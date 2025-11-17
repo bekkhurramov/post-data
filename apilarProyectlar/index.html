@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+<form id="form" class="max-w-4xl mx-auto mt-10 bg-white shadow-md rounded-xl p-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <input class="border p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" type="text" id="title" placeholder="Enter a title">
+        <input class="border p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" type="text" id="description" placeholder="Enter a description">
+        <input class="border p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400 md:col-span-2" type="text" id="image_url" placeholder="Enter an image URL">
+        <select class="border p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" id="category">
+            <option value="electronics">Electronics</option>
+            <option value="clothing">Clothing</option>
+            <option value="books">Books</option>
+        </select>
+        <select class="border p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" id="condition">
+            <option value="new">New</option>
+            <option value="used">Used</option>
+            <option value="broken">Broken</option>
+        </select>
+        <button class="md:col-span-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-md transition">Send</button>
+    </div>
+</form>
+<div id="showProductData" class="max-w-6xl mx-auto mt-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-4"></div>
+<script src="script.js"></script>
+</body>
+</html>
